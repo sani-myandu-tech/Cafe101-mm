@@ -160,7 +160,7 @@ Full DDL, constraints, and seed data are in `Cafe101_Database.sql`.
 ## Author
 
 **Lungisani Mnyandu**
-Final-year Information Systems student, University of KwaZulu-Natal
+Final-year Information Systems and Technology student, University of KwaZulu-Natal
 [GitHub](https://github.com/sani-myandu-tech) · [LinkedIn](https://www.linkedin.com/in/lungisani-mnyandu)
 
 ## License
